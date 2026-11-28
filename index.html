@@ -4,196 +4,298 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mishelle Attie Chattaj | Operations</title>
-  <meta name="description" content="Mishelle Attie Chattaj: operations leader with experience as a startup COO, embassy project manager and operations analyst. Open to operations roles in the United States.">
+  <meta name="description" content="Mishelle Attie Chattaj: operations leader and former startup COO. Scaled weekly users from 26 to 4,868 and built USD 290K in ARR. Open to operations roles in the United States.">
   <meta property="og:title" content="Mishelle Attie Chattaj | Operations">
   <meta property="og:description" content="Startup COO who scaled weekly users from 26 to 4,868 and built USD 290K in ARR. Open to operations roles in the U.S.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f3a5f'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='30' fill='white'>MA</text></svg>">
+  <meta name="theme-color" content="#0b1424">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230b1424'/><text x='50%' y='56%' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23d9b383'>MA</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #faf8f5;
+      --ink: #0b1424;
+      --ink-2: #13203a;
+      --gold: #d9b383;
+      --gold-2: #f0d6b0;
+      --bg: #f7f4ef;
       --surface: #ffffff;
-      --text: #1b1f24;
-      --muted: #5b6470;
-      --line: #e6e1d9;
-      --accent: #1f3a5f;
-      --accent-soft: #e8eef6;
-      --highlight: #b5642f;
-      --shadow: 0 1px 2px rgba(20, 30, 45, .04), 0 8px 24px rgba(20, 30, 45, .06);
+      --text: #121826;
+      --muted: #5e6675;
+      --line: #e5dfd5;
+      --accent: #1d3a6b;
+      --chip: #ece6dc;
+      --shadow: 0 1px 2px rgba(11,20,36,.04), 0 20px 40px -20px rgba(11,20,36,.18);
+      --ease: cubic-bezier(.2,.7,.1,1);
     }
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --bg: #12151a;
-        --surface: #1a1f26;
-        --text: #eceae6;
-        --muted: #9aa3ae;
-        --line: #2a313b;
-        --accent: #8fb3e0;
-        --accent-soft: #1e2a3a;
-        --highlight: #e0a070;
-        --shadow: none;
+        --bg: #0e1522; --surface: #151e2f; --text: #ebe7e0; --muted: #98a1b2;
+        --line: #243049; --accent: #a9c3ef; --chip: #1d2840; --shadow: none;
       }
     }
     :root[data-theme="dark"] {
-      --bg: #12151a;
-      --surface: #1a1f26;
-      --text: #eceae6;
-      --muted: #9aa3ae;
-      --line: #2a313b;
-      --accent: #8fb3e0;
-      --accent-soft: #1e2a3a;
-      --highlight: #e0a070;
-      --shadow: none;
+      --bg: #0e1522; --surface: #151e2f; --text: #ebe7e0; --muted: #98a1b2;
+      --line: #243049; --accent: #a9c3ef; --chip: #1d2840; --shadow: none;
     }
 
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-      -webkit-font-smoothing: antialiased;
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.7 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased; overflow-x: hidden;
     }
-    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-    h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 600; line-height: 1.15; margin: 0; }
-    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    a { color: inherit; }
+    .serif { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; }
+    h1, h2, h3 { margin: 0; font-weight: 400; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+
+    /* Scroll progress */
+    .progress { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 50;
+      background: linear-gradient(90deg, var(--gold), var(--gold-2)); transform-origin: 0 50%; transform: scaleX(0); }
 
     /* Nav */
-    nav {
-      position: sticky; top: 0; z-index: 10;
-      background: color-mix(in srgb, var(--bg) 88%, transparent);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-    }
-    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
-    .brand { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 18px; color: var(--text); text-decoration: none; white-space: nowrap; }
-    .links { display: flex; gap: 22px; align-items: center; }
-    .links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
-    .links a:hover { color: var(--text); }
-    .theme-btn {
-      border: 1px solid var(--line); background: var(--surface); color: var(--text);
-      width: 34px; height: 34px; border-radius: 8px; cursor: pointer; font-size: 15px;
-    }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 40; transition: background .4s, border-color .4s, color .4s; border-bottom: 1px solid transparent; color: #fff; }
+    nav.solid { background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4); border-color: var(--line); color: var(--text); }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .brand { font-family: "Instrument Serif", Georgia, serif; font-size: 24px; text-decoration: none; letter-spacing: .01em; }
+    .brand i { color: var(--gold); }
+    .links { display: flex; gap: 28px; align-items: center; }
+    .links a { text-decoration: none; font-size: 14px; opacity: .75; position: relative; transition: opacity .2s; }
+    .links a::after { content: ""; position: absolute; left: 0; bottom: -4px; height: 1px; width: 100%; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform .35s var(--ease); }
+    .links a:hover { opacity: 1; }
+    .links a:hover::after { transform: scaleX(1); transform-origin: left; }
+    .theme-btn { border: 1px solid currentColor; background: transparent; color: inherit; opacity: .7; width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 14px; transition: opacity .2s, transform .4s var(--ease); }
+    .theme-btn:hover { opacity: 1; transform: rotate(180deg); }
 
     /* Hero */
-    .hero { padding: 88px 0 64px; }
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 8px;
-      font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
-      color: var(--highlight); margin-bottom: 18px;
-    }
-    .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--highlight); }
-    .hero h1 { font-size: clamp(40px, 6vw, 64px); letter-spacing: -.01em; }
-    .hero .role { font-size: clamp(18px, 2.4vw, 22px); color: var(--muted); margin: 16px 0 0; max-width: 720px; }
-    .hero p.lede { font-size: 17px; max-width: 680px; margin: 24px 0 0; }
-    .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-    .btn {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 15px; text-decoration: none;
-      border: 1px solid var(--accent);
-    }
-    .btn.primary { background: var(--accent); color: var(--bg); }
-    .btn.ghost { color: var(--accent); background: transparent; }
-    .btn:hover { filter: brightness(1.08); }
+    .hero { position: relative; min-height: 100vh; min-height: 100svh; background: var(--ink); color: #f3efe8; overflow: hidden; display: flex; align-items: center; isolation: isolate; }
+    .blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: .55; z-index: -2; will-change: transform; }
+    .b1 { width: 560px; height: 560px; background: #2a4a85; top: -160px; left: -120px; animation: drift1 18s ease-in-out infinite alternate; }
+    .b2 { width: 460px; height: 460px; background: #8a5a2e; bottom: -180px; right: -80px; opacity: .45; animation: drift2 22s ease-in-out infinite alternate; }
+    .b3 { width: 340px; height: 340px; background: #3a2f6b; top: 30%; left: 55%; opacity: .4; animation: drift3 16s ease-in-out infinite alternate; }
+    @keyframes drift1 { to { transform: translate(180px, 120px) scale(1.15); } }
+    @keyframes drift2 { to { transform: translate(-160px, -140px) scale(1.1); } }
+    @keyframes drift3 { to { transform: translate(-220px, 80px) scale(.9); } }
+    .grid-bg { position: absolute; inset: 0; z-index: -1; opacity: .07;
+      background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px);
+      background-size: 64px 64px; mask-image: radial-gradient(ellipse at 50% 40%, #000 20%, transparent 75%); -webkit-mask-image: radial-gradient(ellipse at 50% 40%, #000 20%, transparent 75%); }
+    .spot { position: absolute; inset: 0; z-index: -1; pointer-events: none;
+      background: radial-gradient(500px circle at var(--mx, 50%) var(--my, 40%), rgba(217,179,131,.10), transparent 60%); }
+    .hero .wrap { width: 100%; padding-top: 120px; padding-bottom: 80px; }
+    .pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px 7px 10px; border: 1px solid rgba(255,255,255,.18); border-radius: 999px; font-size: 13px; background: rgba(255,255,255,.04); backdrop-filter: blur(6px); }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #5fd38d; box-shadow: 0 0 0 0 rgba(95,211,141,.6); animation: pulse 2s infinite; }
+    @keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(95,211,141,0); } 100% { box-shadow: 0 0 0 0 rgba(95,211,141,0); } }
+    .hero h1 { font-family: "Instrument Serif", Georgia, serif; font-size: clamp(52px, 9vw, 120px); line-height: .98; letter-spacing: -.02em; margin-top: 28px; }
+    .hero h1 .line { display: block; overflow: hidden; padding-bottom: .06em; }
+    .hero h1 .line > span { display: inline-block; transform: translateY(110%); animation: rise 1.1s var(--ease) forwards; }
+    .hero h1 .line:nth-child(2) > span { animation-delay: .12s; }
+    .hero h1 em { color: var(--gold); }
+    @keyframes rise { to { transform: none; } }
+    .rotator { margin-top: 26px; font-size: clamp(18px, 2.4vw, 24px); font-weight: 300; color: rgba(243,239,232,.8); display: flex; flex-wrap: wrap; gap: .35em; align-items: baseline; }
+    .rot { position: relative; display: inline-grid; color: #fff; font-weight: 500; }
+    .rot span { grid-area: 1/1; opacity: 0; transform: translateY(14px); transition: opacity .5s, transform .5s var(--ease); white-space: nowrap; }
+    .rot span.on { opacity: 1; transform: none; }
+    .rot::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; background: linear-gradient(90deg, var(--gold), transparent); }
+    .hero .lede { max-width: 620px; margin: 30px 0 0; color: rgba(243,239,232,.72); font-size: 17px; font-weight: 300; }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px; }
+    .btn { position: relative; display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; font-weight: 500; font-size: 15px; text-decoration: none; overflow: hidden; transition: transform .3s var(--ease), box-shadow .3s; }
+    .btn .arr { transition: transform .3s var(--ease); }
+    .btn:hover { transform: translateY(-2px); }
+    .btn:hover .arr { transform: translateX(4px); }
+    .btn.gold { background: linear-gradient(135deg, var(--gold-2), var(--gold)); color: var(--ink); box-shadow: 0 10px 30px -10px rgba(217,179,131,.6); }
+    .btn.gold::before { content: ""; position: absolute; inset: 0; background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.55) 50%, transparent 70%); transform: translateX(-120%); transition: transform .8s var(--ease); }
+    .btn.gold:hover::before { transform: translateX(120%); }
+    .btn.line-btn { border: 1px solid rgba(255,255,255,.25); color: #fff; }
+    .btn.line-btn:hover { background: rgba(255,255,255,.08); }
+    .scroll-cue { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); width: 22px; height: 36px; border: 1.5px solid rgba(255,255,255,.35); border-radius: 12px; }
+    .scroll-cue::after { content: ""; position: absolute; left: 50%; top: 7px; width: 3px; height: 7px; margin-left: -1.5px; border-radius: 2px; background: var(--gold); animation: cue 1.8s infinite; }
+    @keyframes cue { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(12px); } }
 
-    /* Metrics */
-    .metrics {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
-      background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
-      margin-top: 56px; box-shadow: var(--shadow);
-    }
-    .metric { background: var(--surface); padding: 24px 22px; }
-    .metric .num { font-family: Fraunces, Georgia, serif; font-size: 34px; font-weight: 600; color: var(--accent); line-height: 1.1; }
-    .metric .label { font-size: 14px; color: var(--muted); margin-top: 6px; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 56px; align-items: center; }
+    .hero-grid.has-photo { grid-template-columns: 1.35fr 1fr; }
+    .portrait { position: relative; margin: 0; justify-self: center; width: min(380px, 100%); aspect-ratio: 4/5; display: none; }
+    .has-photo .portrait { display: block; }
+    .portrait img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; border-radius: 28px; filter: saturate(1.02); box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); }
+    .portrait::before { content: ""; position: absolute; inset: -14px; border-radius: 36px; z-index: 0; padding: 1.5px;
+      background: conic-gradient(from var(--ang, 0deg), var(--gold), transparent 30%, #2a4a85 55%, transparent 75%, var(--gold));
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: spin 8s linear infinite; }
+    @property --ang { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+    @keyframes spin { to { --ang: 360deg; } }
+    .portrait .float-tag { position: absolute; z-index: 2; left: -28px; bottom: 36px; background: rgba(11,20,36,.78); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 12px 16px; font-size: 13px; color: rgba(243,239,232,.8); animation: bob 5s ease-in-out infinite; }
+    .portrait .float-tag b { display: block; font-family: "Instrument Serif", Georgia, serif; font-size: 26px; font-weight: 400; color: var(--gold); line-height: 1.1; }
+    @keyframes bob { 50% { transform: translateY(-10px); } }
+    @media (max-width: 960px) { .hero-grid.has-photo { grid-template-columns: 1fr; } .portrait { order: -1; width: min(260px, 70%); } .portrait .float-tag { left: -16px; } }
+
+    /* Fade-in on load for hero bits */
+    .fade { opacity: 0; transform: translateY(16px); animation: fadeUp .9s var(--ease) forwards; }
+    @keyframes fadeUp { to { opacity: 1; transform: none; } }
+
+    /* Marquee */
+    .marquee { background: var(--ink-2); color: rgba(243,239,232,.7); border-top: 1px solid rgba(255,255,255,.06); overflow: hidden; padding: 18px 0; }
+    .marquee .track { display: flex; gap: 48px; width: max-content; animation: scroll 40s linear infinite; }
+    .marquee:hover .track { animation-play-state: paused; }
+    .marquee span { font-family: "Instrument Serif", Georgia, serif; font-size: 22px; white-space: nowrap; display: inline-flex; align-items: center; gap: 48px; }
+    .marquee span::after { content: "✦"; color: var(--gold); font-size: 12px; }
+    @keyframes scroll { to { transform: translateX(-50%); } }
+
+    /* Reveal */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
+    .reveal.in { opacity: 1; transform: none; }
 
     /* Sections */
-    section { padding: 72px 0; border-top: 1px solid var(--line); }
-    .section-head { display: grid; grid-template-columns: 220px 1fr; gap: 40px; }
-    .section-head h2 { font-size: 28px; }
-    .section-head .kicker { font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+    section { padding: 120px 0; position: relative; }
+    .label { display: inline-flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+    .label::before { content: ""; width: 28px; height: 1px; background: var(--gold); }
+    h2.title { font-family: "Instrument Serif", Georgia, serif; font-size: clamp(38px, 5.4vw, 64px); line-height: 1.04; letter-spacing: -.015em; margin-top: 16px; }
+    h2.title em { color: var(--gold); }
+    :root:not([data-theme="dark"]) h2.title em { color: #b07f45; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) h2.title em { color: var(--gold); } }
+
+    /* Metrics */
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 64px; }
+    .metric { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 28px 24px; box-shadow: var(--shadow); position: relative; overflow: hidden; transition: transform .4s var(--ease), border-color .4s; }
+    .metric:hover { transform: translateY(-6px); border-color: var(--gold); }
+    .metric::after { content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: linear-gradient(90deg, var(--gold), transparent); transform: scaleX(0); transform-origin: left; transition: transform 1.2s var(--ease) .3s; }
+    .metric.in::after { transform: scaleX(1); }
+    .metric .num { font-family: "Instrument Serif", Georgia, serif; font-size: clamp(44px, 5vw, 58px); line-height: 1; color: var(--accent); }
+    .metric .cap { font-size: 14px; color: var(--muted); margin-top: 12px; line-height: 1.5; }
 
     /* About */
-    .about p { margin: 0 0 16px; font-size: 17px; }
-    .focus { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-    .chip { background: var(--accent-soft); color: var(--accent); padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 500; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 80px; align-items: start; }
+    .about-grid p { font-size: 18px; color: var(--muted); margin: 0 0 18px; font-weight: 300; }
+    .about-grid p strong { color: var(--text); font-weight: 500; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+    .chip { background: var(--chip); padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 500; transition: background .3s, color .3s, transform .3s var(--ease); cursor: default; }
+    .chip:hover { background: var(--ink); color: var(--gold-2); transform: translateY(-2px); }
 
     /* Timeline */
-    .job { padding-bottom: 36px; margin-bottom: 36px; border-bottom: 1px dashed var(--line); }
-    .job:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
-    .job-top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; }
-    .job h3 { font-size: 22px; }
-    .job .org { color: var(--muted); font-weight: 500; margin-top: 4px; }
-    .job .when { font-size: 14px; color: var(--muted); white-space: nowrap; }
-    .job ul { margin: 14px 0 0; padding-left: 20px; }
-    .job li { margin-bottom: 8px; }
-    .job li strong { color: var(--text); font-weight: 600; }
-    .tag { display: inline-block; font-size: 12px; font-weight: 600; color: var(--highlight); border: 1px solid currentColor; border-radius: 6px; padding: 1px 7px; margin-left: 8px; vertical-align: 3px; font-family: Inter, sans-serif; }
+    .exp { display: grid; grid-template-columns: 300px 1fr; gap: 60px; }
+    .exp-intro { position: sticky; top: 120px; align-self: start; }
+    .exp-intro p { color: var(--muted); margin-top: 20px; font-weight: 300; }
+    .timeline { position: relative; padding-left: 40px; }
+    .timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 1px; background: var(--line); }
+    .timeline .fill { position: absolute; left: 7px; top: 8px; width: 1px; height: 0; background: linear-gradient(var(--gold), #b07f45); transition: height .1s linear; }
+    .job { position: relative; padding-bottom: 56px; }
+    .job:last-child { padding-bottom: 0; }
+    .job::before { content: ""; position: absolute; left: -40px; top: 8px; width: 15px; height: 15px; border-radius: 50%; background: var(--bg); border: 1.5px solid var(--line); transition: border-color .5s, background .5s, box-shadow .5s; }
+    .job.in::before { border-color: var(--gold); background: var(--gold); box-shadow: 0 0 0 6px color-mix(in srgb, var(--gold) 22%, transparent); }
+    .when { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    .job h3 { font-family: "Instrument Serif", Georgia, serif; font-size: 34px; line-height: 1.1; margin-top: 8px; }
+    .org { color: var(--accent); font-weight: 500; margin-top: 4px; }
+    .now { display: inline-block; font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; background: var(--ink); color: var(--gold-2); padding: 3px 9px; border-radius: 999px; vertical-align: 8px; margin-left: 10px; }
+    .job ul { margin: 18px 0 0; padding: 0; list-style: none; }
+    .job li { position: relative; padding-left: 22px; margin-bottom: 12px; color: var(--muted); }
+    .job li::before { content: ""; position: absolute; left: 0; top: 12px; width: 10px; height: 1px; background: var(--gold); }
+    .job li b { color: var(--text); font-weight: 600; }
 
-    /* Cards */
-    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px; box-shadow: var(--shadow); }
-    .card h3 { font-size: 19px; }
-    .card .meta { font-size: 14px; color: var(--muted); margin: 6px 0 12px; }
-    .card p { margin: 0; }
-    .card .stat { display: flex; gap: 20px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
-    .card .stat div { font-size: 13px; color: var(--muted); }
-    .card .stat b { display: block; font-family: Fraunces, Georgia, serif; font-size: 22px; color: var(--accent); font-weight: 600; }
+    /* Projects */
+    .proj-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; flex-wrap: wrap; }
+    .proj-head p { max-width: 380px; color: var(--muted); margin: 0; font-weight: 300; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 56px; }
+    .card { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 34px; box-shadow: var(--shadow); overflow: hidden; transform-style: preserve-3d; transition: transform .25s ease-out, border-color .4s; }
+    .card::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .4s;
+      background: radial-gradient(400px circle at var(--cx, 50%) var(--cy, 50%), color-mix(in srgb, var(--gold) 16%, transparent), transparent 60%); }
+    .card:hover { border-color: color-mix(in srgb, var(--gold) 60%, var(--line)); }
+    .card:hover::before { opacity: 1; }
+    .card .idx { font-family: "Instrument Serif", Georgia, serif; font-size: 15px; color: var(--muted); }
+    .card h3 { font-family: "Instrument Serif", Georgia, serif; font-size: 30px; line-height: 1.1; margin-top: 18px; }
+    .card .meta { font-size: 13px; color: var(--accent); font-weight: 500; margin: 8px 0 16px; }
+    .card p { margin: 0; color: var(--muted); }
+    .stats { display: flex; gap: 28px; flex-wrap: wrap; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+    .stats div { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+    .stats b { display: block; font-family: "Instrument Serif", Georgia, serif; font-size: 32px; font-weight: 400; color: var(--text); letter-spacing: 0; text-transform: none; line-height: 1.1; }
 
     /* Skills */
-    .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 40px; }
-    .skills h3 { font-family: Inter, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
-    .skills .focus { margin-top: 0; }
+    .skills-wrap { background: var(--ink); color: #f3efe8; border-radius: 32px; padding: 80px 64px; position: relative; overflow: hidden; isolation: isolate; }
+    .skills-wrap .blob { opacity: .35; }
+    .skills-wrap .label { color: rgba(243,239,232,.6); }
+    .skills-wrap h2.title em { color: var(--gold) !important; }
+    .skill-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 64px; margin-top: 56px; }
+    .skill-grid h3 { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+    .skill-grid .chips { margin-top: 0; }
+    .skill-grid .chip { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); color: #f3efe8; }
+    .skill-grid .chip:hover { background: var(--gold); color: var(--ink); }
+    .bars { margin-top: 4px; display: grid; gap: 16px; }
+    .bar-row { display: grid; grid-template-columns: 90px 1fr 70px; align-items: center; gap: 14px; font-size: 14px; }
+    .bar { height: 4px; border-radius: 4px; background: rgba(255,255,255,.1); overflow: hidden; }
+    .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--gold), var(--gold-2)); border-radius: 4px; transition: width 1.6s var(--ease); }
+    .bars.in .bar i { width: var(--w); }
+    .bar-row span:last-child { color: rgba(243,239,232,.6); font-size: 12px; text-align: right; }
 
     /* Education */
-    .edu { display: grid; gap: 20px; }
-    .certs { margin: 28px 0 0; padding: 0; list-style: none; }
-    .certs li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
-    .certs li span:last-child { color: var(--muted); font-size: 14px; }
+    .edu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 56px; }
+    .edu { border: 1px solid var(--line); border-radius: 24px; padding: 34px; background: var(--surface); box-shadow: var(--shadow); transition: transform .4s var(--ease); }
+    .edu:hover { transform: translateY(-4px); }
+    .edu h3 { font-family: "Instrument Serif", Georgia, serif; font-size: 28px; line-height: 1.15; margin-top: 10px; }
+    .edu p { color: var(--muted); margin: 10px 0 0; }
+    .edu .badge { display: inline-block; margin-top: 18px; font-size: 13px; font-weight: 500; background: var(--chip); padding: 6px 12px; border-radius: 999px; }
+    .certs { margin: 48px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+    .certs li { display: grid; grid-template-columns: 1fr auto; gap: 16px; padding: 22px 0; border-bottom: 1px solid var(--line); align-items: baseline; transition: padding .4s var(--ease); }
+    .certs li:hover { padding-left: 12px; }
+    .certs strong { font-weight: 500; }
+    .certs .src { color: var(--muted); }
+    .certs .dt { color: var(--muted); font-size: 14px; white-space: nowrap; }
 
     /* Contact */
-    .contact { background: var(--accent); color: var(--bg); border-radius: 18px; padding: 48px; }
-    .contact h2 { font-size: clamp(28px, 4vw, 38px); }
-    .contact p { max-width: 560px; opacity: .9; margin: 14px 0 28px; }
-    .contact .btn.primary { background: var(--bg); color: var(--accent); border-color: var(--bg); }
-    .contact .btn.ghost { color: var(--bg); border-color: color-mix(in srgb, var(--bg) 60%, transparent); }
-    footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
+    .contact { background: var(--ink); color: #f3efe8; border-radius: 32px; padding: 96px 64px; text-align: center; position: relative; overflow: hidden; isolation: isolate; }
+    .contact h2 { font-family: "Instrument Serif", Georgia, serif; font-size: clamp(44px, 7vw, 92px); line-height: 1; letter-spacing: -.02em; }
+    .contact h2 em { color: var(--gold); }
+    .contact p { max-width: 560px; margin: 22px auto 0; color: rgba(243,239,232,.7); font-weight: 300; font-size: 17px; }
+    .contact .cta { justify-content: center; }
+    .email-big { display: inline-block; margin-top: 36px; font-family: "Instrument Serif", Georgia, serif; font-size: clamp(24px, 3.6vw, 40px); text-decoration: none; background: linear-gradient(var(--gold), var(--gold)) 0 100% / 0 1px no-repeat; transition: background-size .5s var(--ease); padding-bottom: 4px; }
+    .email-big:hover { background-size: 100% 1px; }
+    footer { padding: 40px 0 56px; color: var(--muted); font-size: 14px; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    footer a { text-decoration: none; }
+    footer a:hover { color: var(--text); }
 
     /* Responsive */
-    @media (max-width: 860px) {
+    @media (max-width: 960px) {
       .metrics { grid-template-columns: repeat(2, 1fr); }
-      .section-head { grid-template-columns: 1fr; gap: 20px; }
-      .cards, .skills { grid-template-columns: 1fr; }
-      .links a.hide-sm { display: none; }
+      .about-grid, .exp { grid-template-columns: 1fr; gap: 40px; }
+      .exp-intro { position: static; }
+      .cards, .edu-grid, .skill-grid { grid-template-columns: 1fr; }
+      .links a.opt { display: none; }
     }
-    @media (max-width: 560px) {
+    @media (max-width: 600px) {
       .wrap { padding: 0 16px; }
-      .hero { padding: 56px 0 40px; }
-      .links { gap: 14px; }
+      section { padding: 80px 0; }
+      .links { gap: 16px; }
       .links a:not(.keep) { display: none; }
-      .metric { padding: 18px 16px; }
-      .metric .num { font-size: 28px; }
-      section { padding: 56px 0; }
-      .contact { padding: 32px 22px; }
+      .metrics { gap: 12px; }
+      .metric { padding: 22px 18px; border-radius: 16px; }
+      .card, .edu { padding: 26px 22px; }
+      .skills-wrap, .contact { padding: 56px 22px; border-radius: 24px; }
+      .timeline { padding-left: 32px; }
+      .job::before { left: -32px; }
+      .job h3 { font-size: 28px; }
+      .bar-row { grid-template-columns: 76px 1fr 56px; }
+      .blob { filter: blur(60px); }
+      .b1 { width: 340px; height: 340px; } .b2 { width: 300px; height: 300px; } .b3 { width: 220px; height: 220px; }
     }
-    @media print {
-      nav, .cta, .theme-btn { display: none; }
-      section { padding: 28px 0; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .reveal, .fade { opacity: 1 !important; transform: none !important; }
+      .hero h1 .line > span { transform: none !important; }
+      .bar i { width: var(--w) !important; }
     }
   </style>
 </head>
 <body>
-  <nav>
+  <div class="progress" id="progress"></div>
+
+  <nav id="nav">
     <div class="wrap">
-      <a class="brand" href="#top">Mishelle Attie</a>
+      <a class="brand" href="#top">Mishelle <i>Attie</i></a>
       <div class="links">
-        <a href="#about" class="hide-sm">About</a>
+        <a href="#about" class="opt">About</a>
         <a href="#experience">Experience</a>
-        <a href="#projects" class="hide-sm">Projects</a>
-        <a href="#skills" class="hide-sm">Skills</a>
+        <a href="#projects" class="opt">Work</a>
+        <a href="#skills" class="opt">Skills</a>
         <a href="#contact" class="keep">Contact</a>
         <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">◐</button>
       </div>
@@ -201,41 +303,75 @@
   </nav>
 
   <header class="hero" id="top">
-    <div class="wrap">
-      <div class="eyebrow">Open to operations roles in the United States</div>
-      <h1>Mishelle Attie Chattaj</h1>
-      <p class="role">Operations &amp; Business Operations · Program / Project Management · Client Operations</p>
-      <p class="lede">I run operations in fast-moving environments. As COO of a SaaS startup I took weekly active users from 26 to 4,868 and helped build USD 290K in annual recurring revenue. Before that I ran market-entry programs for 50+ companies at the Commercial Office of the Embassy of Israel in Mexico. I studied international trade and market economics, including an exchange semester at Wharton.</p>
-      <div class="cta">
-        <a class="btn primary" href="mailto:mishattie34@gmail.com">Get in touch</a>
-        <a class="btn ghost" href="assets/Mishelle-Attie-Resume.pdf" target="_blank" rel="noopener">Download résumé (PDF)</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/mishelleattie" target="_blank" rel="noopener">LinkedIn</a>
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="grid-bg"></div>
+    <div class="spot" id="spot"></div>
+    <div class="wrap hero-grid" id="heroGrid">
+      <div>
+      <div class="pill fade" style="animation-delay:.1s"><span class="dot"></span>Open to operations roles in the United States</div>
+      <h1>
+        <span class="line"><span>Mishelle</span></span>
+        <span class="line"><span><em>Attie</em> Chattaj</span></span>
+      </h1>
+      <div class="rotator fade" style="animation-delay:.5s">
+        <span>Operations leader for</span>
+        <span class="rot" id="rot">
+          <span class="on">Business Operations</span>
+          <span>Program Management</span>
+          <span>Client Operations</span>
+          <span>Process Optimization</span>
+          <span>Strategy &amp; Growth</span>
+        </span>
       </div>
-
-      <div class="metrics" aria-label="Key results">
-        <div class="metric"><div class="num">187×</div><div class="label">Growth in weekly active users (26 → 4,868)</div></div>
-        <div class="metric"><div class="num">$290K</div><div class="label">Annual recurring revenue from new clients</div></div>
-        <div class="metric"><div class="num">13×</div><div class="label">Monthly net revenue growth in under a year</div></div>
-        <div class="metric"><div class="num">140+</div><div class="label">B2B meetings coordinated for 50+ companies</div></div>
+      <p class="lede fade" style="animation-delay:.7s">Former startup COO. I took weekly active users from 26 to 4,868 and helped build USD 290K in ARR. I've also run market-entry programs for 50+ international companies. Background in global trade and market economics, including an exchange semester at Wharton.</p>
+      <div class="cta fade" style="animation-delay:.9s">
+        <a class="btn gold" href="#contact">Let's work together <span class="arr">→</span></a>
+        <a class="btn line-btn" href="assets/Mishelle-Attie-Resume.pdf" target="_blank" rel="noopener">Download résumé <span class="arr">↓</span></a>
       </div>
+      </div>
+      <figure class="portrait fade" style="animation-delay:.4s">
+        <img src="assets/photo.jpg" alt="Portrait of Mishelle Attie Chattaj" onload="document.getElementById('heroGrid').classList.add('has-photo')" onerror="this.closest('figure').remove()">
+        <div class="float-tag"><b>$290K</b>ARR built as COO</div>
+      </figure>
     </div>
+    <a class="scroll-cue" href="#impact" aria-label="Scroll down"></a>
   </header>
 
-  <section id="about">
-    <div class="wrap section-head">
-      <div>
-        <div class="kicker">About</div>
-        <h2>Operations, process and data</h2>
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Zela</span><span>Embassy of Israel: Commercial Office</span><span>The Wharton School</span><span>Malco.app</span><span>Universidad Iberoamericana</span><span>Expo Seguridad México</span><span>SDG HUB</span>
+      <span>Zela</span><span>Embassy of Israel: Commercial Office</span><span>The Wharton School</span><span>Malco.app</span><span>Universidad Iberoamericana</span><span>Expo Seguridad México</span><span>SDG HUB</span>
+    </div>
+  </div>
+
+  <section id="impact">
+    <div class="wrap">
+      <div class="label reveal">Impact</div>
+      <h2 class="title reveal" style="--d:.08s">Results, <em>measured.</em></h2>
+      <div class="metrics">
+        <div class="metric reveal" style="--d:0s"><div class="num"><span class="count" data-to="4868">0</span></div><div class="cap">Weekly active users, up from 26 (a 187× increase)</div></div>
+        <div class="metric reveal" style="--d:.1s"><div class="num">$<span class="count" data-to="290">0</span>K</div><div class="cap">Annual recurring revenue from new clients</div></div>
+        <div class="metric reveal" style="--d:.2s"><div class="num"><span class="count" data-to="29">0</span>%</div><div class="cap">Conversion rate on key prospects (9 of 31)</div></div>
+        <div class="metric reveal" style="--d:.3s"><div class="num"><span class="count" data-to="140">0</span>+</div><div class="cap">B2B meetings coordinated for 50+ companies</div></div>
       </div>
-      <div class="about">
-        <p>My background is in International Relations, with a focus on global trade and market economics. My work has mostly been hands-on operations: owning the client lifecycle end to end, finding where processes break, and working with engineering and commercial teams to fix them.</p>
-        <p>I build KPI tracking first and decide from it. I'm used to coordinating stakeholders across companies, government bodies and cultures. I work in Spanish (native) and English (C1, IELTS 7.0).</p>
-        <div class="focus">
+    </div>
+  </section>
+
+  <section id="about" style="padding-top:40px">
+    <div class="wrap about-grid">
+      <div>
+        <div class="label reveal">About</div>
+        <h2 class="title reveal" style="--d:.08s">Operations, process and <em>data.</em></h2>
+      </div>
+      <div>
+        <p class="reveal">My background is in <strong>International Relations</strong>, with a focus on global trade and market economics. My work has mostly been <strong>hands-on operations</strong>: owning the client lifecycle end to end, finding where processes break, and working with engineering and commercial teams to fix them.</p>
+        <p class="reveal" style="--d:.1s">I build KPI tracking first and decide from it. I'm used to coordinating stakeholders across companies, government bodies and cultures. I work in <strong>English (C1)</strong> and <strong>Spanish (native)</strong>.</p>
+        <div class="chips reveal" style="--d:.2s">
           <span class="chip">Business Operations</span>
           <span class="chip">Process Optimization</span>
           <span class="chip">Client Onboarding &amp; Success</span>
-          <span class="chip">Project / Program Management</span>
-          <span class="chip">KPI &amp; Performance Reporting</span>
+          <span class="chip">Program Management</span>
+          <span class="chip">KPI Reporting</span>
           <span class="chip">Cross-functional Leadership</span>
           <span class="chip">Stakeholder Management</span>
         </div>
@@ -244,54 +380,45 @@
   </section>
 
   <section id="experience">
-    <div class="wrap section-head">
-      <div>
-        <div class="kicker">Experience</div>
-        <h2>Where I've worked</h2>
+    <div class="wrap exp">
+      <div class="exp-intro">
+        <div class="label reveal">Experience</div>
+        <h2 class="title reveal" style="--d:.08s">Where I've <em>worked.</em></h2>
+        <p class="reveal" style="--d:.16s">From startup operations to economic diplomacy, in fast-paced environments.</p>
       </div>
-      <div>
-        <article class="job">
-          <div class="job-top">
-            <div>
-              <h3>Chief Operating Officer <span class="tag">Current</span></h3>
-              <div class="org">Zela · Mexico City</div>
-            </div>
-            <div class="when">May 2025 – Present</div>
-          </div>
+      <div class="timeline" id="timeline">
+        <div class="fill" id="fill"></div>
+
+        <article class="job reveal">
+          <div class="when">May 2025 – Present</div>
+          <h3>Chief Operating Officer<span class="now">Current</span></h3>
+          <div class="org">Zela · Mexico City</div>
           <ul>
-            <li>Own the full client lifecycle: product demos, onboarding, software implementation, adoption and real-time operational support. Built self-service processes to handle client requests faster.</li>
-            <li>Lead product and process improvements: find operational inefficiencies, prioritize fixes with engineering, and drove the build of an <strong>AI-powered customer support bot</strong> that cut resolution time and friction.</li>
-            <li>Helped grow platform adoption from <strong>26 to 4,868 weekly active users</strong> through client engagement, implementation support and ongoing UX and process improvements.</li>
-            <li>Converted <strong>9 of 31 key prospects (29%)</strong> into active clients, generating <strong>USD 290K in ARR</strong> and growing monthly net revenue from ~USD 500 to <strong>~USD 6,700</strong> in under a year.</li>
+            <li>Own the full client lifecycle: product demos, onboarding, software implementation, adoption and real-time support. Built <b>self-service processes</b> to handle client requests faster.</li>
+            <li>Lead product and process improvements with engineering, and drove the build of an <b>AI-powered customer support bot</b> that cut resolution time and friction.</li>
+            <li>Helped grow adoption from <b>26 to 4,868 weekly active users</b> through client engagement, implementation support and ongoing UX improvements.</li>
+            <li>Converted <b>9 of 31 key prospects (29%)</b>, generating <b>USD 290K ARR</b> and growing monthly net revenue from ~USD 500 to <b>~USD 6,700</b> in under a year.</li>
           </ul>
         </article>
 
-        <article class="job">
-          <div class="job-top">
-            <div>
-              <h3>Project Manager</h3>
-              <div class="org">Commercial Office of the Embassy of Israel in Mexico · Mexico City</div>
-            </div>
-            <div class="when">Jan 2024 – Aug 2024</div>
-          </div>
+        <article class="job reveal">
+          <div class="when">Jan 2024 – Aug 2024</div>
+          <h3>Project Manager</h3>
+          <div class="org">Commercial Office of the Embassy of Israel in Mexico</div>
           <ul>
-            <li>Helped <strong>50+ Israeli companies</strong> enter and expand in the Mexican market, coordinating <strong>140+ B2B meetings</strong> across healthcare, security, telecom, retail, fintech and automotive.</li>
-            <li>Built and maintained relationships with public- and private-sector stakeholders, representing the Commercial Office with companies, government entities and business organizations.</li>
-            <li>Ran market research, KPI analysis and project follow-up, and gave actionable recommendations to the Economic Consul and Business Development Directors.</li>
-            <li>Managed events and institutional communications, including executive sector reports, LinkedIn and newsletters.</li>
+            <li>Helped <b>50+ Israeli companies</b> enter and expand in the Mexican market, coordinating <b>140+ B2B meetings</b> across healthcare, security, telecom, retail, fintech and automotive.</li>
+            <li>Built relationships with public- and private-sector stakeholders, representing the Commercial Office with companies, government entities and business organizations.</li>
+            <li>Ran market research, <b>KPI analysis</b> and project follow-up, and gave recommendations to the Economic Consul and Business Development Directors.</li>
+            <li>Managed events and institutional communications: executive sector reports, LinkedIn and newsletters.</li>
           </ul>
         </article>
 
-        <article class="job">
-          <div class="job-top">
-            <div>
-              <h3>Operations Analyst</h3>
-              <div class="org">Malco.app · Mexico City</div>
-            </div>
-            <div class="when">Aug 2023 – Dec 2023</div>
-          </div>
+        <article class="job reveal">
+          <div class="when">Aug 2023 – Dec 2023</div>
+          <h3>Operations Analyst</h3>
+          <div class="org">Malco.app · Mexico City</div>
           <ul>
-            <li>Managed domestic and international logistics, solving operational problems in real time to keep service delivery on track.</li>
+            <li>Managed <b>domestic and international logistics</b>, solving operational problems in real time to keep service delivery on track.</li>
             <li>Produced market analysis, performance reports and KPI tracking for strategic decisions.</li>
             <li>Managed business databases and analyzed market trends to find growth opportunities.</li>
           </ul>
@@ -301,97 +428,79 @@
   </section>
 
   <section id="projects">
-    <div class="wrap section-head">
-      <div>
-        <div class="kicker">Projects &amp; Leadership</div>
-        <h2>Selected work</h2>
+    <div class="wrap">
+      <div class="proj-head">
+        <div>
+          <div class="label reveal">Selected work</div>
+          <h2 class="title reveal" style="--d:.08s">Projects &amp; <em>leadership.</em></h2>
+        </div>
+        <p class="reveal" style="--d:.16s">Large events, product improvements and research: work that needed both planning and hands-on execution.</p>
       </div>
       <div class="cards">
-        <div class="card">
+        <div class="card tilt reveal">
+          <div class="idx">01</div>
           <h3>Expo Seguridad México 2024</h3>
-          <div class="meta">Project Lead · Embassy of Israel Commercial Office · Apr 2024</div>
+          <div class="meta">Project Lead · Embassy of Israel Commercial Office</div>
           <p>Ran the operational execution of the Embassy's participation: delegation logistics, booth design, networking, stakeholder communications, and post-event commercial and contract follow-up.</p>
-          <div class="stat">
-            <div><b>58</b>business agendas</div>
-            <div><b>10</b>security companies</div>
-            <div><b>3,242</b>contacts reached</div>
-          </div>
+          <div class="stats"><div><b>58</b>Agendas</div><div><b>10</b>Companies</div><div><b>3,242</b>Contacts</div></div>
         </div>
-        <div class="card">
+        <div class="card tilt reveal" style="--d:.1s">
+          <div class="idx">02</div>
           <h3>AI Customer Support Bot</h3>
           <div class="meta">Zela · 2025</div>
-          <p>Found support bottlenecks in the client request flow, set priorities with engineering, and drove the build of an AI support bot plus self-service processes that cut the time and friction of resolving client and user requests.</p>
-          <div class="stat">
-            <div><b>26 → 4,868</b>weekly active users</div>
-          </div>
+          <p>Found bottlenecks in the client request flow, set priorities with engineering, and drove the build of an AI support bot plus self-service processes that cut the time and friction of resolving requests.</p>
+          <div class="stats"><div><b>187×</b>User growth</div><div><b>13×</b>Revenue growth</div></div>
         </div>
-        <div class="card">
+        <div class="card tilt reveal">
+          <div class="idx">03</div>
           <h3>SDG HUB</h3>
-          <div class="meta">Head Community Coordinator · Jan 2023 – Jan 2024</div>
-          <p>Led volunteers in organizing large events, including the <em>Youth Leads</em> Inter-University Congress, and managed logistics and budgets. Ran communication and coordination for initiatives supporting vulnerable communities and migrants.</p>
-          <div class="stat">
-            <div><b>20+</b>volunteers led</div>
-          </div>
+          <div class="meta">Head Community Coordinator · 2023 – 2024</div>
+          <p>Led volunteers in organizing large events, including the <em>Youth Leads</em> Inter-University Congress, and managed logistics and budgets for initiatives supporting vulnerable communities and migrants.</p>
+          <div class="stats"><div><b>20+</b>Volunteers led</div></div>
         </div>
-        <div class="card">
-          <h3>Thesis: U.S. Tariffs &amp; Global Auto</h3>
-          <div class="meta">Universidad Iberoamericana · 2025</div>
+        <div class="card tilt reveal" style="--d:.1s">
+          <div class="idx">04</div>
+          <h3>U.S. Tariffs &amp; the Global Auto Industry</h3>
+          <div class="meta">Undergraduate Thesis · Universidad Iberoamericana</div>
           <p>Analyzed how U.S. tariffs affect the global automotive industry, using game theory as the framework. Covers trade policy, supply chains and strategic decision-making.</p>
+          <div class="stats"><div><b>Game Theory</b>Framework</div></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="skills">
-    <div class="wrap section-head">
-      <div>
-        <div class="kicker">Skills</div>
-        <h2>Toolkit</h2>
-      </div>
-      <div class="skills">
-        <div>
-          <h3>Operations &amp; Project Management</h3>
-          <div class="focus">
-            <span class="chip">Project planning &amp; execution</span>
-            <span class="chip">Process optimization</span>
-            <span class="chip">Cross-functional coordination</span>
-            <span class="chip">Client onboarding</span>
-            <span class="chip">Logistics</span>
-            <span class="chip">Problem solving</span>
+  <section id="skills" style="padding-top:40px">
+    <div class="wrap">
+      <div class="skills-wrap">
+        <div class="blob b1" style="opacity:.3"></div><div class="blob b2" style="opacity:.25"></div>
+        <div class="label reveal">Skills</div>
+        <h2 class="title reveal" style="--d:.08s">The <em>toolkit.</em></h2>
+        <div class="skill-grid">
+          <div class="reveal">
+            <h3>Operations &amp; Projects</h3>
+            <div class="chips">
+              <span class="chip">Project planning &amp; execution</span><span class="chip">Process optimization</span><span class="chip">Cross-functional coordination</span><span class="chip">Client onboarding</span><span class="chip">Logistics</span><span class="chip">Problem solving</span>
+            </div>
           </div>
-        </div>
-        <div>
-          <h3>Analytics</h3>
-          <div class="focus">
-            <span class="chip">KPI tracking &amp; visualization</span>
-            <span class="chip">Market &amp; trend analysis</span>
-            <span class="chip">Performance reporting</span>
-            <span class="chip">Data science for business</span>
+          <div class="reveal" style="--d:.1s">
+            <h3>Analytics</h3>
+            <div class="chips">
+              <span class="chip">KPI tracking &amp; visualization</span><span class="chip">Market &amp; trend analysis</span><span class="chip">Performance reporting</span><span class="chip">Data science for business</span>
+            </div>
           </div>
-        </div>
-        <div>
-          <h3>Software</h3>
-          <div class="focus">
-            <span class="chip">Excel (Advanced)</span>
-            <span class="chip">Power BI</span>
-            <span class="chip">HubSpot</span>
-            <span class="chip">Jira</span>
-            <span class="chip">SAP</span>
-            <span class="chip">Slack</span>
-            <span class="chip">Google Workspace</span>
-            <span class="chip">Microsoft Office</span>
-            <span class="chip">GitHub</span>
+          <div class="reveal">
+            <h3>Software</h3>
+            <div class="chips">
+              <span class="chip">Excel (Advanced)</span><span class="chip">Power BI</span><span class="chip">HubSpot</span><span class="chip">Jira</span><span class="chip">SAP</span><span class="chip">Slack</span><span class="chip">Google Workspace</span><span class="chip">Microsoft Office</span><span class="chip">GitHub</span>
+            </div>
           </div>
-        </div>
-        <div>
-          <h3>Communication &amp; Languages</h3>
-          <div class="focus">
-            <span class="chip">Stakeholder management</span>
-            <span class="chip">Negotiation</span>
-            <span class="chip">Public speaking</span>
-            <span class="chip">English: C1 (IELTS 7.0)</span>
-            <span class="chip">Spanish: Native</span>
-            <span class="chip">Hebrew: Basic</span>
+          <div class="reveal" style="--d:.1s">
+            <h3>Languages</h3>
+            <div class="bars" id="bars">
+              <div class="bar-row"><span>Spanish</span><div class="bar"><i style="--w:100%"></i></div><span>Native</span></div>
+              <div class="bar-row"><span>English</span><div class="bar"><i style="--w:88%"></i></div><span>C1</span></div>
+              <div class="bar-row"><span>Hebrew</span><div class="bar"><i style="--w:30%"></i></div><span>Basic</span></div>
+            </div>
           </div>
         </div>
       </div>
@@ -399,76 +508,137 @@
   </section>
 
   <section id="education">
-    <div class="wrap section-head">
-      <div>
-        <div class="kicker">Education</div>
-        <h2>Education &amp; certifications</h2>
-      </div>
-      <div>
-        <div class="edu">
-          <div class="job">
-            <div class="job-top">
-              <div>
-                <h3>The Wharton School, University of Pennsylvania</h3>
-                <div class="org">Academic Exchange: Business Strategy &amp; Global Markets · Philadelphia, PA</div>
-              </div>
-              <div class="when">Aug 2024 – Dec 2024</div>
-            </div>
-          </div>
-          <div class="job">
-            <div class="job-top">
-              <div>
-                <h3>Universidad Iberoamericana</h3>
-                <div class="org">B.A. International Relations, Global Trade &amp; Market Economics · Mexico City</div>
-              </div>
-              <div class="when">Aug 2021 – Dec 2025</div>
-            </div>
-            <ul>
-              <li>GPA 9.3 / 10.0 · Academic Excellence Scholarship</li>
-            </ul>
-          </div>
+    <div class="wrap">
+      <div class="label reveal">Education</div>
+      <h2 class="title reveal" style="--d:.08s">Education &amp; <em>certifications.</em></h2>
+      <div class="edu-grid">
+        <div class="edu reveal">
+          <div class="when">Aug 2024 – Dec 2024 · Philadelphia, PA</div>
+          <h3>The Wharton School, University of Pennsylvania</h3>
+          <p>Academic Exchange: Business Strategy &amp; Global Markets</p>
         </div>
-        <ul class="certs">
-          <li><span><strong>Data Science &amp; AI Applied to Business</strong>, Universidad de Palermo</span><span>Jan 2025</span></li>
-          <li><span><strong>IELTS English, Band 7.0 (CEFR C1)</strong>, The Anglo Institute</span><span>Dec 2023</span></li>
-          <li><span><strong>Startup Immersion Program</strong>, Bizrael × Made in Israel</span><span>Jul – Aug 2021</span></li>
-        </ul>
+        <div class="edu reveal" style="--d:.1s">
+          <div class="when">Aug 2021 – Dec 2025 · Mexico City</div>
+          <h3>Universidad Iberoamericana</h3>
+          <p>B.A. International Relations: Global Trade &amp; Market Economics</p>
+          <span class="badge">GPA 9.3 / 10 · Academic Excellence Scholarship</span>
+        </div>
       </div>
+      <ul class="certs">
+        <li class="reveal"><span><strong>Data Science &amp; AI Applied to Business</strong> <span class="src">· Universidad de Palermo</span></span><span class="dt">Jan 2025</span></li>
+        <li class="reveal"><span><strong>IELTS English: Band 7.0 (CEFR C1)</strong> <span class="src">· The Anglo Institute</span></span><span class="dt">Dec 2023</span></li>
+        <li class="reveal"><span><strong>Startup Immersion Program</strong> <span class="src">· Bizrael × Made in Israel</span></span><span class="dt">2021</span></li>
+      </ul>
     </div>
   </section>
 
-  <section id="contact" style="border-top:0">
+  <section id="contact" style="padding-top:40px">
     <div class="wrap">
-      <div class="contact">
-        <h2>Let's talk operations.</h2>
+      <div class="contact reveal">
+        <div class="blob b1" style="opacity:.35"></div><div class="blob b2" style="opacity:.3"></div>
+        <div class="grid-bg"></div>
+        <h2>Let's talk <em>operations.</em></h2>
         <p>I'm looking for operations, business operations and program management roles in the United States. Email or LinkedIn is the best way to reach me.</p>
-        <div class="cta" style="margin-top:0">
-          <a class="btn primary" href="mailto:mishattie34@gmail.com">mishattie34@gmail.com</a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/mishelleattie" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn ghost" href="assets/Mishelle-Attie-Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+        <a class="email-big" href="mailto:mishattie34@gmail.com">mishattie34@gmail.com</a>
+        <div class="cta">
+          <a class="btn gold" href="https://www.linkedin.com/in/mishelleattie" target="_blank" rel="noopener">Connect on LinkedIn <span class="arr">→</span></a>
+          <a class="btn line-btn" href="assets/Mishelle-Attie-Resume.pdf" target="_blank" rel="noopener">Résumé (PDF) <span class="arr">↓</span></a>
         </div>
       </div>
     </div>
   </section>
 
   <footer>
-    <div class="wrap">© <span id="yr">2026</span> Mishelle Attie Chattaj</div>
+    <div class="wrap">
+      <span>© <span id="yr">2026</span> Mishelle Attie Chattaj</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
   </footer>
 
   <script>
     (function () {
       var root = document.documentElement;
-      var saved = null;
-      try { saved = localStorage.getItem('theme'); } catch (e) {}
-      if (saved) root.setAttribute('data-theme', saved);
+      var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Theme
+      try { var saved = localStorage.getItem('theme'); if (saved) root.setAttribute('data-theme', saved); } catch (e) {}
       document.getElementById('themeBtn').addEventListener('click', function () {
-        var current = root.getAttribute('data-theme') ||
-          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        var next = current === 'dark' ? 'light' : 'dark';
+        var cur = root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        var next = cur === 'dark' ? 'light' : 'dark';
         root.setAttribute('data-theme', next);
         try { localStorage.setItem('theme', next); } catch (e) {}
       });
       document.getElementById('yr').textContent = new Date().getFullYear();
+
+      // Nav + progress + timeline fill
+      var nav = document.getElementById('nav'), prog = document.getElementById('progress');
+      var tl = document.getElementById('timeline'), fill = document.getElementById('fill');
+      function onScroll() {
+        var y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+        nav.classList.toggle('solid', y > innerHeight * 0.85);
+        prog.style.transform = 'scaleX(' + (h > 0 ? y / h : 0) + ')';
+        var r = tl.getBoundingClientRect();
+        var p = Math.min(Math.max((innerHeight * 0.6 - r.top) / r.height, 0), 1);
+        fill.style.height = (p * (r.height - 16)) + 'px';
+      }
+      addEventListener('scroll', onScroll, { passive: true });
+      addEventListener('resize', onScroll);
+      onScroll();
+
+      // Rotating role
+      var items = document.querySelectorAll('#rot span'), ri = 0;
+      if (!reduce) setInterval(function () {
+        items[ri].classList.remove('on');
+        ri = (ri + 1) % items.length;
+        items[ri].classList.add('on');
+      }, 2400);
+
+      // Cursor spotlight in hero
+      var hero = document.getElementById('top'), spot = document.getElementById('spot');
+      hero.addEventListener('pointermove', function (e) {
+        var r = hero.getBoundingClientRect();
+        spot.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        spot.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+
+      // Count-up
+      function countUp(el) {
+        var to = +el.dataset.to, start = null, dur = 1800;
+        if (reduce) { el.textContent = to.toLocaleString('en-US'); return; }
+        function step(t) {
+          if (!start) start = t;
+          var k = Math.min((t - start) / dur, 1), e = 1 - Math.pow(1 - k, 4);
+          el.textContent = Math.round(to * e).toLocaleString('en-US');
+          if (k < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      // Reveal on scroll
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          var el = en.target;
+          el.classList.add('in');
+          el.querySelectorAll && el.querySelectorAll('.count').forEach(countUp);
+          if (el.querySelector && el.querySelector('#bars')) document.getElementById('bars').classList.add('in');
+          io.unobserve(el);
+        });
+      }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+
+      // Card tilt + glow
+      if (!reduce && matchMedia('(hover: hover)').matches) {
+        document.querySelectorAll('.tilt').forEach(function (c) {
+          c.addEventListener('pointermove', function (e) {
+            var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+            c.style.setProperty('--cx', x * 100 + '%');
+            c.style.setProperty('--cy', y * 100 + '%');
+            c.style.transform = 'perspective(900px) rotateX(' + ((0.5 - y) * 5) + 'deg) rotateY(' + ((x - 0.5) * 6) + 'deg) translateY(-4px)';
+          });
+          c.addEventListener('pointerleave', function () { c.style.transform = ''; });
+        });
+      }
     })();
   </script>
 </body>
