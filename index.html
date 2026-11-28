@@ -130,12 +130,8 @@
     @keyframes bob { 50% { transform: translateY(-10px); } }
     @media (max-width: 960px) { .hero-grid.has-photo { grid-template-columns: minmax(0,1fr); } .portrait { order: -1; width: min(260px, 70%); } .portrait .float-tag { left: -16px; } }
 
-    /* Girly touches */
-    .sparkle { position: absolute; z-index: -1; color: #ffc4dc; pointer-events: none; animation: twinkle 3.2s ease-in-out infinite; text-shadow: 0 0 12px rgba(255,120,180,.8); }
-    @keyframes twinkle { 0%,100% { opacity: .15; transform: scale(.6) rotate(0deg); } 50% { opacity: 1; transform: scale(1) rotate(45deg); } }
-    .hero h1 em { background: linear-gradient(100deg, #ff4f9a 0%, #ffc4dc 35%, #ff7eb6 55%, #e0187a 100%); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 6s ease-in-out infinite alternate; padding-right: .08em; }
-    @keyframes shimmer { to { background-position: 100% 0; } }
-    .marquee span::after { content: "\2661" !important; font-size: 16px !important; }
+    /* Pink accents */
+    .hero h1 em { background: linear-gradient(100deg, #ff4f9a 0%, #ffc4dc 35%, #ff7eb6 55%, #e0187a 100%); background-size: 100% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: .08em; }
     .skill-grid .chip:hover { color: #fff !important; }
     .hero { background: radial-gradient(ellipse at 20% 0%, #4a1230 0%, var(--ink) 60%); }
     .card .idx { color: var(--accent); }
@@ -149,7 +145,7 @@
     .marquee .track { display: flex; gap: 48px; width: max-content; animation: scroll 40s linear infinite; }
     .marquee:hover .track { animation-play-state: paused; }
     .marquee span { font-family: "Instrument Serif", Georgia, serif; font-size: 22px; white-space: nowrap; display: inline-flex; align-items: center; gap: 48px; }
-    .marquee span::after { content: "✦"; color: var(--gold); font-size: 12px; }
+    .marquee span::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
     @keyframes scroll { to { transform: translateX(-50%); } }
 
     /* Reveal */
@@ -316,7 +312,6 @@
   <header class="hero" id="top">
     <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
     <div class="grid-bg"></div>
-    <span class="sparkle" style="top:18%;left:8%;font-size:14px;animation-delay:0s">✦</span><span class="sparkle" style="top:30%;left:46%;font-size:10px;animation-delay:1.1s">✦</span><span class="sparkle" style="top:70%;left:12%;font-size:18px;animation-delay:.6s">✦</span><span class="sparkle" style="top:14%;right:12%;font-size:20px;animation-delay:1.8s">✦</span><span class="sparkle" style="bottom:18%;right:38%;font-size:12px;animation-delay:2.4s">✦</span><span class="sparkle" style="top:55%;right:6%;font-size:15px;animation-delay:.3s">✦</span>
     <div class="spot" id="spot"></div>
     <div class="wrap hero-grid" id="heroGrid">
       <div>
